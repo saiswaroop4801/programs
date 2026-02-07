@@ -1,0 +1,36 @@
+.link
+{
+    display: flex;
+    gap: 25px;
+    margin-left:300px;
+    font-size:20px
+}
+.link a{
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    margin-top:-40px
+}
+.bottom{
+    background-color:#f2f2f2;
+    padding-top:-10px;
+    font-size: 40px;
+}
+
+.parta{
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding-top: -20px;
+    padding-right:400px;
+    gap: 40px;
+    padding-left: 100px;
+}
+.parta p{
+    color: white;
+    font-size: 20px;
+    margin: 0;
+    max-width: 45%;
+}
+
